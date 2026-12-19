@@ -1,0 +1,215 @@
+[
+    {
+        "name": "fileid",
+        "type": "STRING"
+    },
+    {
+        "name": "stusab",
+        "type": "STRING"
+    },
+    {
+        "name": "sumlevel",
+        "type": "INTEGER"
+    },
+    {
+        "name": "component",
+        "type": "STRING"
+    },
+    {
+        "name": "logrecno",
+        "type": "INTEGER"
+    },
+    {
+        "name": "us",
+        "type": "STRING"
+    },
+    {
+        "name": "region",
+        "type": "STRING"
+    },
+    {
+        "name": "division",
+        "type": "STRING"
+    },
+    {
+        "name": "statece",
+        "type": "STRING"
+    },
+    {
+        "name": "state",
+        "type": "STRING"
+    },
+    {
+        "name": "county",
+        "type": "STRING"
+    },
+    {
+        "name": "cousub",
+        "type": "STRING"
+    },
+    {
+        "name": "place",
+        "type": "STRING"
+    },
+    {
+        "name": "tract",
+        "type": "STRING"
+    },
+    {
+        "name": "blkgrp",
+        "type": "STRING"
+    },
+    {
+        "name": "concit",
+        "type": "STRING"
+    },
+    {
+        "name": "aianhh",
+        "type": "STRING"
+    },
+    {
+        "name": "aianhhfp",
+        "type": "STRING"
+    },
+    {
+        "name": "aihhtli",
+        "type": "STRING"
+    },
+    {
+        "name": "aitsce",
+        "type": "STRING"
+    },
+    {
+        "name": "aits",
+        "type": "STRING"
+    },
+    {
+        "name": "anrc",
+        "type": "STRING"
+    },
+    {
+        "name": "cbsa",
+        "type": "STRING"
+    },
+    {
+        "name": "csa",
+        "type": "STRING"
+    },
+    {
+        "name": "metdiv",
+        "type": "STRING"
+    },
+    {
+        "name": "macc",
+        "type": "STRING"
+    },
+    {
+        "name": "memi",
+        "type": "STRING"
+    },
+    {
+        "name": "necta",
+        "type": "STRING"
+    },
+    {
+        "name": "cnecta",
+        "type": "STRING"
+    },
+    {
+        "name": "nectadiv",
+        "type": "STRING"
+    },
+    {
+        "name": "ua",
+        "type": "STRING"
+    },
+    {
+        "name": "blank1",
+        "type": "STRING"
+    },
+    {
+        "name": "cdcurr",
+        "type": "STRING"
+    },
+    {
+        "name": "sldu",
+        "type": "STRING"
+    },
+    {
+        "name": "sldl",
+        "type": "STRING"
+    },
+    {
+        "name": "blank2",
+        "type": "STRING"
+    },
+    {
+        "name": "blank3",
+        "type": "STRING"
+    },
+    {
+        "name": "zcta5",
+        "type": "STRING"
+    },
+    {
+        "name": "submcd",
+        "type": "STRING"
+    },
+    {
+        "name": "sdelm",
+        "type": "STRING"
+    },
+    {
+        "name": "sdsec",
+        "type": "STRING"
+    },
+    {
+        "name": "sduni",
+        "type": "STRING"
+    },
+    {
+        "name": "ur",
+        "type": "STRING"
+    },
+    {
+        "name": "pci",
+        "type": "STRING"
+    },
+    {
+        "name": "blank5",
+        "type": "STRING"
+    },
+    {
+        "name": "blank6",
+        "type": "STRING"
+    },
+    {
+        "name": "puma5",
+        "type": "STRING"
+    },
+    {
+        "name": "blank7",
+        "type": "STRING"
+    },
+    {
+        "name": "geoid",
+        "type": "STRING",
+        "mode": "REQUIRED"
+    },
+    {
+        "name": "name",
+        "type": "STRING"
+    },
+    {
+        "name": "bttr",
+        "type": "STRING"
+    },
+    {
+        "name": "btbg",
+        "type": "STRING"
+    },
+    {
+        "name": "blank8",
+        "type": "STRING"
+    }
+]
